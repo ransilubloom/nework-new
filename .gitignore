@@ -1,0 +1,14 @@
+node_modules
+.build
+out
+.env*
+.wrangler
+*.tsbuildinfo
+
+# dev-only sample photos copied by `npm run catalog:sample`
+public/sample
+# downloaded at build time from the admin server (never commit)
+public/img
+# database backups contain private data
+backups/
+*.dump
